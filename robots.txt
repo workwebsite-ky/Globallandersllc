@@ -1,0 +1,6 @@
+# robots.txt — Global Landers LLC
+User-agent: *
+Allow: /
+Disallow: /404.html
+
+Sitemap: https://globallanders.com/sitemap.xml

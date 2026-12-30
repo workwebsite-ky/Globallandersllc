@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Your emails might not be arriving — and nobody tells you | Global Landers LLC</title>
+<meta name="description" content="Gmail, Yahoo and Microsoft tightened their sender rules between 2024 and 2025. Most small businesses never heard about it. Here are the four things to check.">
+<meta name="keywords" content="email deliverability small business, SPF DKIM DMARC setup, emails going to spam, Gmail sender requirements">
+<meta name="author" content="Global Landers LLC">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<link rel="canonical" href="https://globallanders.com/blog/small-business-email-deliverability.html">
+
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Global Landers LLC">
+<meta property="og:title" content="Your emails might not be arriving — and nobody tells you | Global Landers LLC">
+<meta property="og:description" content="Gmail, Yahoo and Microsoft tightened their sender rules between 2024 and 2025. Most small businesses never heard about it. Here are the four things to check.">
+<meta property="og:url" content="https://globallanders.com/blog/small-business-email-deliverability.html">
+<meta property="og:image" content="https://globallanders.com/assets/img/blog/blog-5.jpg">
+<meta property="og:locale" content="en_US">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@GlobalLanderllc">
+<meta name="twitter:title" content="Your emails might not be arriving — and nobody tells you | Global Landers LLC">
+<meta name="twitter:description" content="Gmail, Yahoo and Microsoft tightened their sender rules between 2024 and 2025. Most small businesses never heard about it. Here are the four things to check.">
+<meta name="twitter:image" content="https://globallanders.com/assets/img/blog/blog-5.jpg">
+<meta name="theme-color" content="#0A1628">
+
+<link rel="icon" type="image/png" href="../assets/img/favicon.png">
+<link rel="apple-touch-icon" href="../assets/img/apple-touch-icon.png">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;550;600;650;700&family=Sora:wght@600;700;750&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+<link rel="stylesheet" href="../assets/css/style.css">
+
+<script type="application/ld+json">{
+  "@context":"https://schema.org",
+  "@type":"ProfessionalService",
+  "@id":"https://globallanders.com/#organization",
+  "name":"Global Landers LLC",
+  "alternateName":"Global Landers",
+  "url":"https://globallanders.com/",
+  "logo":"https://globallanders.com/assets/img/logo.png",
+  "image":"https://globallanders.com/assets/img/hero-main.jpg",
+  "description":"Florida-based digital marketing agency helping small businesses grow with Google and Meta ads, sales funnels, social media marketing and web design.",
+  "telephone":"+17867411714",
+  "email":"contactglanders@gmail.com",
+  "priceRange":"$$",
+  "address":{"@type":"PostalAddress","addressRegion":"FL","addressCountry":"US"},
+  "areaServed":[{"@type":"Country","name":"United States"},{"@type":"Country","name":"Canada"},{"@type":"Country","name":"United Kingdom"},{"@type":"Country","name":"Australia"},{"@type":"Country","name":"New Zealand"},{"@type":"Country","name":"Ireland"}],
+  "serviceType":["Digital Marketing","Pay Per Click Advertising","Social Media Marketing","Web Design","Sales Funnel Optimization","Logo Design"],
+  "sameAs":["https://www.facebook.com/GlobalLandersLLC/","https://www.instagram.com/globallandersllc/","https://www.linkedin.com/company/global-landers-llc/","https://x.com/GlobalLanderllc","https://www.youtube.com/@GlobalLandersLLC","https://www.tiktok.com/@globallandersllc","https://www.threads.com/@globallandersllc","https://www.pinterest.com/globallanders/","https://clutch.co/profile/global-landers","https://www.trustpilot.com/review/globallanders.com"]
+}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting",
+"headline":"Your emails might not be arriving — and nobody tells you","description":"Gmail, Yahoo and Microsoft tightened their sender rules between 2024 and 2025. Most small businesses never heard about it. Here are the four things to check.","image":"https://globallanders.com/assets/img/blog/blog-5.jpg",
+"datePublished":"2026-11-12","dateModified":"2026-11-12",
+"author":{"@type":"Organization","name":"Global Landers LLC","url":"https://globallanders.com/"},
+"publisher":{"@id":"https://globallanders.com/#organization"},
+"mainEntityOfPage":{"@type":"WebPage","@id":"https://globallanders.com/blog/small-business-email-deliverability.html"},
+"articleSection":"Email Marketing","inLanguage":"en-US"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[
+{"@type":"ListItem","position":1,"name":"Home","item":"https://globallanders.com/"},
+{"@type":"ListItem","position":2,"name":"Blog","item":"https://globallanders.com/blog.html"},
+{"@type":"ListItem","position":3,"name":"Your emails might not be arriving — and nobody tells you","item":"https://globallanders.com/blog/small-business-email-deliverability.html"}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Why are my business emails going to spam?","acceptedAnswer":{"@type":"Answer","text":"The most common cause is missing or misconfigured authentication records. Without SPF, DKIM and DMARC, receiving servers cannot verify that mail claiming to come from your domain genuinely does, and may filter it. Sending to people who did not opt in, and high complaint rates, also damage domain reputation."}},{"@type":"Question","name":"Do the bulk sender rules apply to small businesses?","acceptedAnswer":{"@type":"Answer","text":"The specific bulk obligations are generally tied to volume thresholds, commonly cited at around 5,000 messages per day to consumer addresses. Authentication expectations, however, affect inbox placement at any volume, so a small sender without SPF, DKIM and DMARC can still have delivery problems."}},{"@type":"Question","name":"How do I set up SPF, DKIM and DMARC?","acceptedAnswer":{"@type":"Answer","text":"These are DNS records, and in most cases your email provider or web host can configure them for you. Ask them directly whether all three are in place for your domain. If you also send marketing email through a separate platform, that platform must be authorised in your records as well."}}]}</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="header">
+  <div class="wrap nav">
+    <a class="brand" href="../index.html" aria-label="Global Landers LLC home">
+      <img src="../assets/img/logo.png" alt="Global Landers LLC logo" width="560" height="212">
+    </a>
+    <nav class="nav-links" aria-label="Main navigation"><a href="../index.html">Home</a><a href="../about.html">About</a><a href="../services.html">Services</a><a href="../packages.html">Packages</a><a href="../portfolio.html">Portfolio</a><a href="../blog.html">Blog</a><a href="../contact.html">Contact</a></nav>
+    <div class="nav-cta">
+      <a class="nav-phone" href="tel:+17867411714"><i class="fa-solid fa-phone"></i>+1 786-741-1714</a>
+      <a class="btn btn--primary btn--sm" href="../contact.html">Free Consultation</a>
+      <button class="burger" aria-label="Open menu" aria-expanded="false" aria-controls="mobileMenu"><i class="fa-solid fa-bars"></i></button>
+    </div>
+  </div>
+</header>
+
+<div class="mobile-menu" id="mobileMenu">
+  <nav aria-label="Mobile navigation"><a class="m-link" href="../index.html">Home<i class="fa-solid fa-chevron-right"></i></a><a class="m-link" href="../about.html">About<i class="fa-solid fa-chevron-right"></i></a><a class="m-link" href="../services.html">Services<i class="fa-solid fa-chevron-right"></i></a><a class="m-link" href="../packages.html">Packages<i class="fa-solid fa-chevron-right"></i></a><a class="m-link" href="../portfolio.html">Portfolio<i class="fa-solid fa-chevron-right"></i></a><a class="m-link" href="../blog.html">Blog<i class="fa-solid fa-chevron-right"></i></a><a class="m-link" href="../contact.html">Contact<i class="fa-solid fa-chevron-right"></i></a></nav>
+  <div class="m-foot">
+    <a class="btn btn--primary btn--full" href="../contact.html"><i class="fa-solid fa-calendar-check"></i> Free Consultation</a>
+    <a class="btn btn--ghost-light btn--full" href="tel:+17867411714"><i class="fa-solid fa-phone"></i> +1 786-741-1714</a>
+    <div class="socials" style="margin-top:14px;justify-content:center"><a class="soc" href="https://www.facebook.com/GlobalLandersLLC/" target="_blank" rel="noopener noreferrer" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a><a class="soc" href="https://www.instagram.com/globallandersllc/" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a><a class="soc" href="https://www.linkedin.com/company/global-landers-llc/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a><a class="soc" href="https://x.com/GlobalLanderllc" target="_blank" rel="noopener noreferrer" aria-label="X"><i class="fa-brands fa-x-twitter"></i></a><a class="soc" href="https://www.youtube.com/@GlobalLandersLLC" target="_blank" rel="noopener noreferrer" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a><a class="soc" href="https://www.tiktok.com/@globallandersllc" target="_blank" rel="noopener noreferrer" aria-label="TikTok"><i class="fa-brands fa-tiktok"></i></a><a class="soc" href="https://www.threads.com/@globallandersllc" target="_blank" rel="noopener noreferrer" aria-label="Threads"><i class="fa-brands fa-threads"></i></a><a class="soc" href="https://www.pinterest.com/globallanders/" target="_blank" rel="noopener noreferrer" aria-label="Pinterest"><i class="fa-brands fa-pinterest-p"></i></a></div>
+  </div>
+</div>
+<main id="main"><section class="phero">
+  <div class="wrap phero__inner">
+    <div class="crumb"><a href="../index.html">Home</a><i class="fa-solid fa-chevron-right"></i><a href="../blog.html">Blog</a><i class="fa-solid fa-chevron-right"></i><span>Email Marketing</span></div>
+    <h1>Your emails might not be arriving — and nobody tells you</h1>
+    <div style="display:flex;flex-wrap:wrap;gap:12px 24px;margin-top:24px;color:rgba(255,255,255,.62);font-size:.92rem">
+      <span><i class="fa-regular fa-calendar"></i> November 12, 2026</span>
+      <span><i class="fa-regular fa-clock"></i> 9 min read</span>
+      <span><i class="fa-solid fa-tag"></i> Email Marketing</span>
+      <span><i class="fa-regular fa-user"></i> Global Landers LLC</span>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap">
+    <article class="article">
+      <img class="article-hero-img" src="../assets/img/blog/blog-5.jpg" alt="Your emails might not be arriving — and nobody tells you" width="1200" height="514">
+
+      <p>Here is a failure nobody warns you about. When an email you send is filtered into a spam folder, you are not told. There is no bounce message, no error, no notification. From your side the send looks completely successful. From the recipient's side, nothing happened.</p>
+      <p>The follow-up that never got a reply may never have been read. The quote you chased twice may have been sitting in a junk folder both times. And you would have no way of knowing.</p>
+      <p>Between 2024 and 2025 the major inbox providers tightened their requirements considerably, and most small business owners never heard about it. Here is what changed and what to check.</p>
+
+      <h2>What changed, and roughly when</h2>
+      <ul>
+        <li><strong>February 2024</strong> &mdash; Google and Yahoo began enforcing a set of sender requirements covering authentication, unsubscribe handling and spam complaint rates.</li>
+        <li><strong>May 2025</strong> &mdash; Microsoft began enforcing its own equivalent requirements for Outlook and Hotmail addresses.</li>
+        <li><strong>November 2025</strong> &mdash; Google moved from slowing non-compliant bulk mail down to rejecting it outright.</li>
+      </ul>
+      <div class="callout callout--warn">
+        <p><strong>A caveat worth stating plainly.</strong> Much of what circulates about these requirements traces back to email vendor blogs rather than primary documentation, and the specifics do change. Treat the figures below as indicative and check the current Google, Yahoo and Microsoft sender documentation before relying on an exact number.</p>
+      </div>
+
+      <h2>The assumption that catches people out</h2>
+      <p>The most common reaction, and it is a reasonable one: <em>"Those are bulk sender rules. I send three hundred emails a month, not five thousand a day. It does not apply to me."</em></p>
+      <p>The volume thresholds &mdash; commonly cited at around 5,000 messages per day to consumer addresses &mdash; do govern the specific bulk sender obligations. That part is true.</p>
+      <p>Authentication is a different matter. SPF, DKIM and DMARC are how an inbox provider verifies that mail claiming to come from your domain genuinely does. A domain without them is asking for trust it has not established, at any volume. Filtering decisions are made on reputation and verification, not only on how much you send.</p>
+
+      <h2>Four things to check</h2>
+
+      <h3>1. SPF, DKIM and DMARC on your sending domain</h3>
+      <p>These are three DNS records. In plain terms: SPF lists which servers are allowed to send mail for your domain. DKIM adds a cryptographic signature proving a message was not altered. DMARC tells receiving servers what to do when a message fails those checks, and asks them to report back.</p>
+      <p>You almost certainly do not need to configure these by hand. Your email provider or web host can usually set them up, and most have a documented process. The thing to do is ask them directly: <em>"Are SPF, DKIM and DMARC configured for our domain?"</em> If the answer is vague, that is your answer.</p>
+      <p>One detail that commonly trips people up: if you send marketing email through a separate platform, that platform needs to be authorised in your SPF record too. Otherwise your newsletters fail authentication even though your normal mail passes.</p>
+
+      <h3>2. One-click unsubscribe on marketing email</h3>
+      <p>Marketing and promotional messages are expected to include a working one-click unsubscribe, and to honour it quickly &mdash; within about two days is the commonly cited expectation. Any reputable email platform handles this automatically. If you send marketing email manually from a normal mailbox, this is one of several reasons not to.</p>
+
+      <h3>3. Keep spam complaints low</h3>
+      <p>A complaint rate of 0.3% is the figure most commonly quoted as a ceiling, with meaningfully lower regarded as safer. In practical terms: if roughly three people in every thousand mark your email as spam, you are in difficulty.</p>
+      <p>The fix is almost never technical. It is sending relevant mail to people who remember asking for it.</p>
+
+      <h3>4. Only email people who actually opted in</h3>
+      <p>Purchased lists, scraped addresses and "everyone who ever emailed us" are the fastest ways to damage a domain's reputation &mdash; and reputation damage follows the domain, which means it also affects your ordinary business correspondence. The invoice you send to a client can end up in spam because of a newsletter you sent to strangers.</p>
+
+      <h2>The two-minute test</h2>
+      <p>Send your next newsletter, or any normal business email, to a Gmail address you do not own &mdash; a friend, a family member, a colleague at another company. Then ask them to look, and to tell you honestly which folder it landed in.</p>
+      <p>That is it. It costs nothing and it answers the question directly. Do the same with an Outlook address and a Yahoo address if you have access to them, because the three providers filter differently.</p>
+      <div class="callout">
+        <p><strong>One more thing worth checking:</strong> does your business email actually come from your own domain? Sending business mail from a free consumer address is increasingly treated with suspicion, and it costs you credibility with customers independently of any filtering question.</p>
+      </div>
+
+      <h2>What this is worth</h2>
+      <p>For most small businesses, email is the cheapest channel they have and the one they pay least attention to. A deliverability problem does not announce itself; it just quietly reduces the effectiveness of everything you send, including the messages you most need to arrive.</p>
+      <p>Checking takes an afternoon. Fixing it is usually a conversation with your hosting provider. There are very few marketing tasks with that ratio of effort to consequence.</p>
+
+      <div class="callout" style="margin-top:46px;background:var(--navy-800);border-left-color:var(--blue-500)">
+        <p style="color:rgba(255,255,255,.85);margin-bottom:14px"><strong style="color:#fff">Want us to check this for your business?</strong> Our free 30-minute consultation covers exactly this kind of audit. You keep the written plan whether you work with us or not.</p>
+        <a class="btn btn--primary btn--sm" href="../contact.html">Book a free consultation <i class="fa-solid fa-arrow-right"></i></a>
+      </div>
+    </article>
+  </div>
+</section>
+
+<section class="section section--paper section--tight">
+  <div class="wrap">
+    <div class="sec-head sec-head--center reveal" style="margin-bottom:38px"><h2 style="font-size:clamp(1.5rem,2.4vw,2rem)">Keep reading</h2></div>
+    <div class="post-grid" style="grid-template-columns:repeat(2,1fr)">
+      <article class="post reveal">
+        <a href="december-marketing-advantage.html" class="post__img"><img src="../assets/img/blog/blog-2.jpg" alt="Everyone goes quiet in December. That is the opportunity." loading="lazy" width="1200" height="675"></a>
+        <div class="post__body">
+          <div class="post__meta"><span class="post__cat">Planning</span><span><i class="fa-regular fa-clock"></i> 6 min read</span></div>
+          <h3><a href="december-marketing-advantage.html">Everyone goes quiet in December. That is the opportunity.</a></h3>
+          <p>Marketing stops mid-December, then everyone restarts on the same day. The businesses that build in the quiet month arrive already live.</p>
+          <a class="link-arrow" href="december-marketing-advantage.html">Read article <i class="fa-solid fa-arrow-right"></i></a>
+        </div>
+      </article>
+      <article class="post reveal">
+        <a href="ai-search-and-your-small-business.html" class="post__img"><img src="../assets/img/blog/blog-6.jpg" alt="AI search is answering questions your website used to answer" loading="lazy" width="1200" height="675"></a>
+        <div class="post__body">
+          <div class="post__meta"><span class="post__cat">Search</span><span><i class="fa-regular fa-clock"></i> 8 min read</span></div>
+          <h3><a href="ai-search-and-your-small-business.html">AI search is answering questions your website used to answer</a></h3>
+          <p>Search engines increasingly answer the question before anyone clicks. Here is what a small business should actually do about it.</p>
+          <a class="link-arrow" href="ai-search-and-your-small-business.html">Read article <i class="fa-solid fa-arrow-right"></i></a>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+<section class="cta-band">
+  <div class="cta-band__bg"><img src="../assets/img/cta-scale.jpg" alt="" loading="lazy" width="1920" height="1080"></div>
+  <div class="wrap cta-band__inner reveal">
+    <span class="eyebrow"><i class="fa-solid fa-bolt"></i> Let's talk</span>
+    <h2>Ready to grow your business?</h2>
+    <p>Book a free 30-minute consultation. We will give you a straight assessment of what is working, what is not, and what to fix first — whether you hire us or not.</p>
+    <div class="hero__actions">
+      <a class="btn btn--primary" href="../contact.html">Get Your Free Consultation <i class="fa-solid fa-arrow-right"></i></a>
+      <a class="btn btn--ghost-light" href="tel:+17867411714"><i class="fa-solid fa-phone"></i> +1 786-741-1714</a>
+    </div>
+  </div>
+</section>
+</main><footer class="footer">
+  <div class="wrap">
+    <div class="footer__grid">
+      <div class="footer__brand">
+        <img src="../assets/img/logo.png" alt="Global Landers LLC" width="560" height="212" loading="lazy">
+        <p>A Florida-based digital marketing agency helping small businesses, startups and local companies grow with ads, websites, funnels and social media that actually convert.</p>
+        <div class="socials"><a class="soc" href="https://www.facebook.com/GlobalLandersLLC/" target="_blank" rel="noopener noreferrer" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a><a class="soc" href="https://www.instagram.com/globallandersllc/" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a><a class="soc" href="https://www.linkedin.com/company/global-landers-llc/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a><a class="soc" href="https://x.com/GlobalLanderllc" target="_blank" rel="noopener noreferrer" aria-label="X"><i class="fa-brands fa-x-twitter"></i></a><a class="soc" href="https://www.youtube.com/@GlobalLandersLLC" target="_blank" rel="noopener noreferrer" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a><a class="soc" href="https://www.tiktok.com/@globallandersllc" target="_blank" rel="noopener noreferrer" aria-label="TikTok"><i class="fa-brands fa-tiktok"></i></a><a class="soc" href="https://www.threads.com/@globallandersllc" target="_blank" rel="noopener noreferrer" aria-label="Threads"><i class="fa-brands fa-threads"></i></a><a class="soc" href="https://www.pinterest.com/globallanders/" target="_blank" rel="noopener noreferrer" aria-label="Pinterest"><i class="fa-brands fa-pinterest-p"></i></a></div>
+        <div class="review-badges" style="margin-top:22px">
+          <a class="rev-badge" href="https://clutch.co/profile/global-landers" target="_blank" rel="noopener noreferrer">
+            <i class="fa-solid fa-award"></i><div><span>Verified on</span><strong>Clutch</strong></div>
+          </a>
+          <a class="rev-badge" href="https://www.trustpilot.com/review/globallanders.com" target="_blank" rel="noopener noreferrer">
+            <i class="fa-solid fa-star"></i><div><span>Reviews on</span><strong>Trustpilot</strong></div>
+          </a>
+        </div>
+      </div>
+      <div><h4>Company</h4><div class="footer__links"><a href="../index.html">Home</a><a href="../about.html">About</a><a href="../services.html">Services</a><a href="../packages.html">Packages</a><a href="../portfolio.html">Portfolio</a><a href="../blog.html">Blog</a><a href="../contact.html">Contact</a></div></div>
+      <div><h4>Services</h4><div class="footer__links"><a href="../services.html#ads">Google &amp; Meta Ads</a><a href="../services.html#sales">Sales Optimization</a><a href="../services.html#social">Social Media Marketing</a><a href="../services.html#web">Web Design &amp; Development</a><a href="../services.html#logo">Logo &amp; Brand Identity</a><a href="../services.html#video">Promo Video Production</a></div></div>
+      <div>
+        <h4>Get in touch</h4>
+        <div class="footer__contact">
+          <a href="tel:+17867411714"><i class="fa-solid fa-phone"></i><span>+1 786-741-1714</span></a>
+          <a href="mailto:contactglanders@gmail.com"><i class="fa-solid fa-envelope"></i><span>contactglanders@gmail.com</span></a>
+          <span><i class="fa-solid fa-location-dot"></i><span>Florida, USA<br>Serving the US, Canada, UK, Australia, New&nbsp;Zealand &amp; Ireland</span></span>
+          <span><i class="fa-solid fa-clock"></i><span>Mon–Fri, 9:00 AM – 6:00 PM ET<br>We reply within one business day</span></span>
+        </div>
+      </div>
+    </div>
+    <div class="footer__bar">
+      <span>&copy; <span data-year>2026</span> Global Landers LLC. All rights reserved.</span>
+      <div class="footer__bar-links">
+        <a href="../privacy.html">Privacy Policy</a>
+        <a href="../terms.html">Terms of Service</a>
+        <a href="../sitemap.xml">Sitemap</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<a class="wa-float" href="https://wa.me/17867411714" target="_blank" rel="noopener noreferrer" aria-label="Chat on WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+<button class="to-top" aria-label="Back to top"><i class="fa-solid fa-arrow-up"></i></button>
+<script src="../assets/js/main.js"></script>
+</body>
+</html>
